@@ -1,5 +1,3 @@
-# wildhack
-
 # WILD_CARD — Tiger Re-Identification & Field Monitoring App
 
 A Flutter application built for wildlife monitoring and individual tiger re-identification, designed around offline-capable field workflows, local SQLite storage, and sighting/sync management.
