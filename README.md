@@ -1,6 +1,31 @@
 # wildhack
 
-A new Flutter project.
+# WILD_CARD — Tiger Re-Identification & Field Monitoring App
+
+A Flutter application built for wildlife monitoring and individual tiger re-identification, designed around offline-capable field workflows, local SQLite storage, and sighting/sync management.
+
+## Key Features
+* **Tiger Re-Identification & Registry:** Browse and register individual tigers (`tiger_registry_page.dart`, `tiger_registration_dialog.dart`) and view reference imagery (`tiger_reference_image.dart`).
+* **Encounter & Sightings Ledger:** Record field encounters (`encounter_screen.dart`) and review historical logs (`sightings_ledger_page.dart`).
+* **Offline-First Data & Sync:** Local SQLite persistence (`database_service.dart`, `assets/db/wildcard.db`) with session management (`session_service.dart`) and field sync workflows (`field_sync_page.dart`, `sync_service.dart`).
+* **Model & Evaluation Utilities:** Includes `tflite_service.dart`, integration tests (`integration_test/tflite_database_integration_test.dart`), and evaluation scripts under `eval/` (`batch_eval.py`, `batch_report.md`).
+
+## Project Structure
+```text
+lib/
+├── main.dart
+├── app_routes.dart
+├── color.dart
+├── models/          # Sync and data models
+├── screens/         # Dashboard, encounter, registry, ledger, sync, auth
+├── services/        # Database, session, sync, TFLite services
+└── widgets/         # Reusable UI components
+assets/
+├── db/              # Local SQLite database (wildcard.db)
+├── images/          # App backgrounds, icons, demo imagery
+└── tiger_db_photo/  # Reference tiger images
+eval/              # Batch evaluation scripts and reports
+test/              # Unit, widget, DB, and pipeline inspection scripts
 
 ## Getting Started
 
