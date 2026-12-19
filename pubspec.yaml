@@ -1,0 +1,54 @@
+name: wildhack
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  tflite_flutter: ^0.12.1
+  sqflite: ^2.3.0
+  path_provider: ^2.1.2
+  path: ^1.9.0
+  image: ^4.1.7
+  cupertino_icons: ^2.0.0
+  image_picker: ^1.2.4
+  file_picker: ^13.1.0
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/demo/
+    - assets/tiger_db_photo/
+    - assets/db/wildcard.db
+    - assets/models/yolov8n_tiger_saved_model/yolov8n_tiger_float32.tflite
+    - assets/models/flank_classifier_saved_model/flank_classifier_float32.tflite
+    - assets/models/tiger_reid_saved_model/tiger_reid_float32.tflite
+
+flutter_launcher_icons:
+  image_path: "assets/images/app_icon.png"
+  android: true
+  ios: true
+  windows:
+    generate: true
+    image_path: "assets/images/app_icon.png"
+  web:
+    generate: true
+    image_path: "assets/images/app_icon.png"

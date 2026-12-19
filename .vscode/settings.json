@@ -1,0 +1,7 @@
+{
+  "java.project.referencedLibraries": [],
+  "files.exclude": {
+    "**/jni/**": true,
+    "**/.gradle/**": true
+  }
+}
